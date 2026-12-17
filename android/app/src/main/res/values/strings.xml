@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="talk">Hey UC</string>
+    <string name="control_summary">Floating mic for voice typing over any keyboard, and voice control of your phone.</string>
+    <string name="control_description">Shows a small Hey UC mic on the edge of the screen while a keyboard is open: tap it, speak, and your words are typed into the text box. It also lets Hey UC act on your voice commands: go back or home, lock the phone, scroll, tap what you name on the screen, type, read the screen aloud, and press WhatsApp\'s send / call button when you ask it to. Hey UC only reads the screen when you give it a command.</string>
+</resources>

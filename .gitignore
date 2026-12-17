@@ -1,0 +1,20 @@
+# Build output
+build/
+*.apk
+*.zip
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/app/build/
+android/local.properties
+
+# Signing keys and secrets: never commit
+android/keystore.properties
+*.jks
+*.keystore
+keys.json
+.env
+
+# macOS
+.DS_Store
